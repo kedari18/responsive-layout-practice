@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive learning page demonstrating semantic HTML, divs, Flexbox, and CSS Grid.">
+  <title>Learn at Your Pace | Responsive Layout Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Bright Path home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>Bright Path</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#courses">Explore lessons</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Small steps. Real progress.</p>
+          <h1 id="hero-title">Make room for <span>what's next.</span></h1>
+          <p class="hero-description">Build useful skills with short, welcoming lessons designed to fit your day. Start with one topic and learn at your own pace.</p>
+          <a class="button" href="#courses">Browse learning paths <span aria-hidden="true">→</span></a>
+          <p class="supporting-note">Free to explore · Beginner friendly</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-sun"></div>
+          <div class="art-card art-card-back"></div>
+          <div class="art-card art-card-front">
+            <span class="art-label">YOUR NEXT CHAPTER</span>
+            <span class="art-line art-line-long"></span>
+            <span class="art-line art-line-short"></span>
+            <span class="art-check">✓</span>
+          </div>
+          <span class="art-sparkle sparkle-one">✦</span>
+          <span class="art-sparkle sparkle-two">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses section-wrap" id="courses" aria-labelledby="courses-title">
+      <div class="section-intro">
+        <p class="eyebrow">Choose a starting point</p>
+        <h2 id="courses-title">Explore learning paths</h2>
+        <p>Practical topics, clear steps, and plenty of room to practice.</p>
+      </div>
+
+      <!-- Each div groups the content for one card; CSS Grid arranges the cards responsively. -->
+      <div class="card-grid">
+        <div class="course-card">
+          <div class="card-icon icon-code" aria-hidden="true">&lt;/&gt;</div>
+          <p class="card-kicker">6 short lessons</p>
+          <h3>Web foundations</h3>
+          <p>Get comfortable with the building blocks behind websites and learn by making a page of your own.</p>
+          <a class="card-link" href="#about">View learning path <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="course-card">
+          <div class="card-icon icon-design" aria-hidden="true">◈</div>
+          <p class="card-kicker">4 short lessons</p>
+          <h3>Everyday design</h3>
+          <p>Explore color, spacing, and layout choices that make digital experiences easier to use.</p>
+          <a class="card-link" href="#about">View learning path <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="course-card">
+          <div class="card-icon icon-growth" aria-hidden="true">↗</div>
+          <p class="card-kicker">5 short lessons</p>
+          <h3>Creative habits</h3>
+          <p>Find simple ways to stay curious, make time for practice, and keep moving forward.</p>
+          <a class="card-link" href="#about">View learning path <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-inner">
+        <p class="eyebrow">Learning, made approachable</p>
+        <h2 id="about-title">Your next step can be a small one.</h2>
+        <p>Take a lesson, try an idea, and come back whenever you are ready. Progress is built one curious moment at a time.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>Bright Path</span>
+      </a>
+      <p>Keep learning, one step at a time.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

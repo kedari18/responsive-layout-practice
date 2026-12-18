@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive student information table built with HTML and CSS.">
+  <title>Student Directory | Responsive Layout Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="eyebrow">HTML table practice</p>
+    <h1>Student directory</h1>
+    <p class="intro">A simple directory made with semantic table elements. On a small screen, scroll the table area sideways to see every column.</p>
+  </header>
+
+  <main class="content">
+    <section class="directory" aria-labelledby="directory-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="directory-title">Current students</h2>
+          <p>Five example records for a web development class.</p>
+        </div>
+        <span class="record-count">5 students</span>
+      </div>
+
+      <!-- Keep the table in a scrollable wrapper so its columns stay readable on phones. -->
+      <div class="table-scroll" role="region" aria-label="Student information table" tabindex="0">
+        <table>
+          <caption>Student names, contact details, courses, and enrollment status</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Name</th>
+              <th scope="col">Email</th>
+              <th scope="col">Course</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ST-104</td>
+              <td>Kedari G</td>
+              <td><a href="mailto:kedarig@example.com">kedarig@example.com</a></td>
+              <td>Web Design</td>
+              <td><span class="status status-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>ST-108</td>
+              <td>Aniket</td>
+              <td><a href="mailto:aniket@example.com">aniket@example.com</a></td>
+              <td>HTML &amp; CSS</td>
+              <td><span class="status status-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>ST-113</td>
+              <td>Nana</td>
+              <td><a href="mailto:nana@example.com">nana@example.com</a></td>
+              <td>UI Foundations</td>
+              <td><span class="status status-review">On leave</span></td>
+            </tr>
+            <tr>
+              <td>ST-121</td>
+              <td>Chetan</td>
+              <td><a href="mailto:chetan@example.com">chetan@example.com</a></td>
+              <td>Responsive Design</td>
+              <td><span class="status status-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>ST-127</td>
+              <td>Sagar</td>
+              <td><a href="mailto:sagar@example.com">sagar@example.com</a></td>
+              <td>Web Design</td>
+              <td><span class="status status-complete">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="scroll-hint">Tip: on a touch screen, swipe left or right inside the table to view all columns.</p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Responsive Layout Practice <span aria-hidden="true">·</span> Built with HTML and CSS</p>
+  </footer>
+</body>
+</html>
